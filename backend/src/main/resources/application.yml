@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/langapp
+    username: postgres
+    password: cristian13790
+  jpa:
+    hibernate:
+      ddl-auto: update   # keep your tables, add new columns automatically
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  sql:
+    init:
+      mode: always   # make sure data.sql always runs
+
+server:
+  port: 8080

@@ -1,0 +1,2 @@
+package com.example.langapp.auth.dto;
+public record RegisterRequest(String username, String email, String password) {}

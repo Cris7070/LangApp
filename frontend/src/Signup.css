@@ -1,0 +1,97 @@
+/* Background */
+.signup-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+  text-align: center;
+}
+
+/* Title */
+.signup-container .title {
+  font-size: 3rem;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* Form card */
+.login-card, .signup-card {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  width: 350px;
+  text-align: center;
+  animation: fadeIn 0.6s ease;
+}
+
+.login-card h2, .signup-card h2 {
+  margin-bottom: 20px;
+  color: #444;
+}
+
+/* Inputs */
+.login-card input, .signup-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  transition: border 0.3s;
+}
+
+.login-card input:focus, .signup-card input:focus {
+  border: 1px solid #667eea;
+  outline: none;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #667eea;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #5563d6;
+}
+
+/* Toggle buttons (Signup/Login) */
+.tab-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.tab-buttons button {
+  width: auto;
+  padding: 10px 20px;
+  background: #eee;
+  color: #333;
+  font-weight: normal;
+}
+
+.tab-buttons button:hover {
+  background: #ddd;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

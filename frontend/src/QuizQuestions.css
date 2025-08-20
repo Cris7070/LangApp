@@ -1,0 +1,125 @@
+/* Full-page background */
+.quiz-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #6dd5ed, #2193b0); /* new gradient */
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Main container */
+.quiz-container {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Back button */
+.back-btn {
+  background: #444;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 15px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background 0.2s;
+}
+.back-btn:hover {
+  background: #222;
+}
+
+/* Title */
+.quiz-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+/* Question card */
+.question-card {
+  background: #fafafa;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.question-text {
+  font-size: 18px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+/* Answer buttons */
+.answers {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.answer-btn {
+  padding: 12px;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+  background: #fff;        /* ✅ White background so text is visible */
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;             /* ✅ Dark text */
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.answer-btn:hover {
+  background: #f1f1f1;
+}
+
+.answer-btn.selected {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.answer-btn.correct {
+  background: #28a745 !important;
+  color: white;
+  border-color: #28a745;
+}
+
+.answer-btn.wrong {
+  background: #dc3545 !important;
+  color: white;
+  border-color: #dc3545;
+}
+
+/* Footer */
+.quiz-footer {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.submit-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background: #0056b3;
+}
+
+.score-text {
+  font-size: 20px;
+  font-weight: bold;
+}

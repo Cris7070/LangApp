@@ -1,0 +1,51 @@
+/* Language choice page */
+.language-choice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6dd5ed, #2193b0);
+  font-family: "Segoe UI", sans-serif;
+  color: white;
+  text-align: center;
+}
+
+.language-choice h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+
+.language-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  width: 80%;
+  max-width: 800px;
+}
+
+.language-card {
+  background: white;
+  color: #222;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.language-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.language-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.language-card p {
+  font-size: 1rem;
+  color: #555;
+}
